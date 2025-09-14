@@ -1,0 +1,84 @@
+"""
+Structure des URLs générées automatiquement par le router :
+
+FORMATIONS:
+- GET    /api/formations/                    - Liste des formations
+- POST   /api/formations/                    - Créer une formation
+- GET    /api/formations/{slug}/             - Détail d'une formation
+- PUT    /api/formations/{slug}/             - Modifier une formation (complet)
+- PATCH  /api/formations/{slug}/             - Modifier une formation (partiel)
+- DELETE /api/formations/{slug}/             - Supprimer une formation
+
+Actions personnalisées pour les formations:
+- GET    /api/formations/stats/              - Statistiques des formations
+- GET    /api/formations/featured/           - Formations mises en avant
+- GET    /api/formations/by_type/            - Filtrer par type
+- GET    /api/formations/{slug}/programmes_complets/ - Programmes complets d'une formation
+
+OBJECTIFS:
+- GET    /api/objectifs/                     - Liste des objectifs
+- POST   /api/objectifs/                     - Créer un objectif
+- GET    /api/objectifs/{id}/                - Détail d'un objectif
+- PUT    /api/objectifs/{id}/                - Modifier un objectif
+- DELETE /api/objectifs/{id}/                - Supprimer un objectif
+
+DÉBOUCHÉS:
+- GET    /api/debouches/                     - Liste des débouchés
+- POST   /api/debouches/                     - Créer un débouché
+- GET    /api/debouches/{id}/                - Détail d'un débouché
+- PUT    /api/debouches/{id}/                - Modifier un débouché
+- DELETE /api/debouches/{id}/                - Supprimer un débouché
+- GET    /api/debouches/by_formation_and_type/ - Débouchés par formation et type
+
+PROGRAMMES:
+- GET    /api/programmes/                    - Liste des programmes
+- POST   /api/programmes/                    - Créer un programme
+- GET    /api/programmes/{id}/               - Détail d'un programme
+- PUT    /api/programmes/{id}/               - Modifier un programme
+- DELETE /api/programmes/{id}/               - Supprimer un programme
+
+MODULES:
+- GET    /api/modules/                       - Liste des modules
+- POST   /api/modules/                       - Créer un module
+- GET    /api/modules/{id}/                  - Détail d'un module
+- PUT    /api/modules/{id}/                  - Modifier un module
+- DELETE /api/modules/{id}/                  - Supprimer un module
+
+Et ainsi de suite pour tous les autres modèles...
+
+URLs PERSONNALISÉES:
+- GET    /api/search/                        - Recherche avancée
+- GET    /api/types/                         - Types de formations disponibles
+
+EXEMPLES D'UTILISATION:
+
+1. Récupérer toutes les formations:
+   GET /api/formations/
+
+2. Rechercher des formations:
+   GET /api/search/?q=informatique&type=licence&limit=10
+
+3. Formations par type:
+   GET /api/formations/by_type/?type=master
+
+4. Formations mises en avant:
+   GET /api/formations/featured/
+
+5. Statistiques:
+   GET /api/formations/stats/
+
+6. Détail d'une formation:
+   GET /api/formations/licence-informatique/
+
+7. Débouchés d'une formation spécifique:
+   GET /api/debouches/?formation=1&type_debouche=metier
+
+8. Modules d'un programme:
+   GET /api/modules/?programme=1
+
+9. Filtres multiples:
+   GET /api/formations/?type_formation=licence&is_featured=true&search=info
+
+10. Pagination:
+    GET /api/formations/?page=2&page_size=5
+"""
